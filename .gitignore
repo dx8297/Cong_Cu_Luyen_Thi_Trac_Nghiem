@@ -1,0 +1,28 @@
+# Cấu hình dự án và đăng nhập
+.clasp.json
+.clasprc.json
+.env
+.env.*
+credentials*.json
+token*.json
+*.pem
+*.key
+# Tệp người dùng và bản xuất
+private/
+.local/
+exports/
+*.csv
+*.xlsx
+*.xls
+*.pdf
+*.docx
+*.zip
+*.json
+*.txt
+!examples/questions.*
+!docs/LICENSE-PDFjs.txt
+# Tệp tạo tự động
+.DS_Store
+Thumbs.db
+node_modules/
+*.log

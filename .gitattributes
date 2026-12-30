@@ -1,0 +1,6 @@
+* text=auto eol=lf
+*.gs linguist-language=JavaScript
+*.jpg binary
+*.png binary
+apps-script/PdfEngine.html linguist-vendored=true -diff
+examples/questions.csv text eol=crlf
