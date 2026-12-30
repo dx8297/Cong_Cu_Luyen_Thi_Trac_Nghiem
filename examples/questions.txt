@@ -1,0 +1,15 @@
+Mã câu: VD001
+Môn học: Toán
+Chủ đề: Số học
+Độ khó: Dễ
+Câu hỏi: 2 + 3 bằng bao nhiêu?
+A: 3
+B: 4
+C: 5
+D: 6
+E:
+F:
+Đáp án: C
+Điểm: 1
+Giải thích: 2 + 3 = 5.
+Sử dụng: true
